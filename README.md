@@ -2,20 +2,19 @@
 
 **Asad Mohammed**<br>
 
-## Reflection Section
+## Reflection
 
-**What I learned across all modules:**  
-I learned about machine learning, classification, Support Vector Machines, Decision Trees, dimensionality reduction, Artificial Neural Networks, and Natural Language Processing.<br>
+Working through the seven projects gave me an opportunity to explore different areas of machine learning by implementing algorithms and analyzing their results. I started with the fundamentals of machine learning and gradually worked with more advanced techniques, including classification, Support Vector Machines, Decision Trees, dimensionality reduction, neural networks, and Natural Language Processing.
 
-**Skills developed:**  
-I developed skills in data preprocessing, model training, model tuning, data visualization, and model evaluation.<br>
+One important takeaway was understanding that building a machine learning model involves more than selecting an algorithm. Preparing the data, choosing suitable features, adjusting model parameters, and evaluating predictions are all important parts of the process. For example, in the California Housing project, I compared different prediction models and explored how hyperparameter tuning could improve results.
 
-**How these projects prepare me for real-world ML tasks:**  
-These projects helped me understand how to apply machine learning techniques, analyze data, build predictive models, and evaluate results to solve real-world problems.<br>
+I also gained hands-on experience using Python and machine learning libraries to implement models, visualize data, and interpret evaluation results. Working with neural networks and Natural Language Processing further expanded my understanding of how AI can be used with both numerical data and text.
+
+I plan to apply these concepts in my professional career by developing machine learning solutions, experimenting with different algorithms, evaluating their effectiveness, and using data to support practical business and technology decisions.
 
 ## AI Statement
 
-I used Generative AI tools to help understand concepts, clarify project instructions, and troubleshoot coding issues. I reviewed the suggestions and used them to support my learning and completion of these projects.<br>
+During these projects, I used Generative AI tools such as ChatGPT as an additional learning resource. I used them to clarify technical concepts, understand Python errors, explore different approaches to programming tasks, and improve my understanding of model outputs. I also used AI assistance when organizing explanations for my assignments. I treated the generated suggestions as guidance and reviewed them in the context of my coursework and project requirements.
 
 ## Projects completed in this course:<br>
 
