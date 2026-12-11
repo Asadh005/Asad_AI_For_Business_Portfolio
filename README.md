@@ -29,4 +29,4 @@ I used Generative AI tools to help understand concepts, clarify project instruct
 
 ## Link to the Project Notebooks:<br>
 
-- [Google Drive Project Folder]([PASTE_YOUR_PUBLIC_GOOGLE_DRIVE_LINK_HERE](https://drive.google.com/drive/folders/1QsLQSzhRmUUx2Wn9JeSam1tx-fdagppS?usp=sharing)<br>
+- [Google Drive Project Folder](https://drive.google.com/drive/folders/1QsLQSzhRmUUx2Wn9JeSam1tx-fdagppS?usp=sharing)<br>
