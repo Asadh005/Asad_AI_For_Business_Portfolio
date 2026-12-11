@@ -1,6 +1,6 @@
 # Applied AI Solutions for Business and Technology<br>
 
-**Mohammed Asad**<br>
+**Asad Mohammed**<br>
 
 ## Reflection Section
 
